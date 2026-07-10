@@ -1,0 +1,11 @@
+## Ignore Visual Studio temporary files, build results, and user files
+.vs/
+[Dd]ebug/
+[Rr]elease/
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.log
