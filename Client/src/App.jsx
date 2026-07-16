@@ -9,6 +9,7 @@ import OtpVerifyPage from './pages/authPage/otpVerifyPage'
 import ResetPasswordPage from './pages/authPage/ResetPasswordPage'
 import AOS from 'aos'
 import 'aos/dist/aos.css'
+import ResigrationLevel1 from './pages/RegistrationPage/ResigrationLevel1'
 
 function App() {
     useEffect(() => {
@@ -31,6 +32,7 @@ function App() {
                         <Route path="/forgot-password" element={<ForgotPage />} />
                         <Route path="/verify-otp" element={<OtpVerifyPage />} />
                         <Route path="/reset-password" element={<ResetPasswordPage />} />
+                        <Route path="student-registration" element={<ResigrationLevel1 />} />
                     </Routes>
                 </main>
                 <Footer />
