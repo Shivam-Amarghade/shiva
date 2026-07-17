@@ -1,5 +1,7 @@
 import React from 'react';
-import aboutImg from '../../../../public/assets/agri_research.png';
+import img1 from '../../../../public/assets/img1.png';
+import img2 from '../../../../public/assets/img2.png';
+import img3 from '../../../../public/assets/img3.png';
 
 const features = [
     {
@@ -71,39 +73,42 @@ const AboutMissionSection = () => {
 
                 {/* Main Content Grid */}
                 <div className="grid md:grid-cols-2 gap-16 items-center">
-                    {/* Left — Image */}
-                    <div className="relative" data-aos="fade-right" data-aos-duration="900">
-                        <div className="relative rounded-3xl overflow-hidden">
-                            <img
-                                src={aboutImg}
-                                alt="RVSKVV Agriculture Research"
-                                className="w-full h-[460px] object-cover"
-                            />
-                            {/* Gradient overlay */}
-                            <div className="absolute inset-0"
-                                style={{ background: 'linear-gradient(135deg, rgba(22,101,52,0.5), rgba(16,185,129,0.3))' }}>
+                    {/* Left — Image Collage */}
+                    <div className="relative w-full h-auto md:h-[500px] lg:h-[650px] flex items-center justify-center py-10 md:py-0" data-aos="fade-right" data-aos-duration="900">
+                        {/* Background Decorative Shapes */}
+                        <div className="absolute top-[5%] md:top-[10%] -left-[2%] md:-left-[5%] w-[80%] md:w-[70%] h-[40%] md:h-[80%] rounded-[30px] md:rounded-[40px] opacity-90"
+                             style={{ backgroundColor: '#0f172a', transform: 'rotate(-4deg)' }}></div>
+                        <div className="absolute top-[40%] md:top-[15%] -right-[2%] md:-right-[5%] w-[70%] md:w-[60%] h-[40%] md:h-[70%] rounded-[30px] md:rounded-[40px] opacity-90"
+                             style={{ backgroundColor: '#fbbf24', transform: 'rotate(6deg)' }}></div>
+                        <div className="absolute bottom-[5%] right-[5%] md:right-[10%] w-[50%] md:w-[40%] h-[20%] md:h-[30%] rounded-[24px] md:rounded-[32px] opacity-90"
+                             style={{ backgroundColor: '#1e3a8a', transform: 'rotate(-3deg)' }}></div>
+
+                        {/* Images Container */}
+                        <div className="relative w-full md:h-full flex flex-col md:block items-center justify-center gap-6 px-4 md:px-0">
+                            {/* Image 1 (Main Image) */}
+                            <div className="relative md:absolute w-full md:w-[68%] aspect-[4/5] md:aspect-auto md:h-[75%] md:left-0 md:top-1/2 md:-translate-y-1/2 
+                                            rounded-[32px] overflow-hidden border-[6px] md:border-[8px] border-white shadow-[0_20px_40px_rgba(0,0,0,0.15)] 
+                                            transition-all duration-300 hover:-translate-y-[6px] hover:scale-[1.02] 
+                                            md:-rotate-[4deg] z-30 hover:z-50">
+                                <img src={img3} alt="Crop Research" className="w-full h-full object-cover" />
                             </div>
-                            {/* Floating badge */}
-                            <div className="absolute bottom-6 left-6 bg-white rounded-2xl px-5 py-3 shadow-xl flex items-center gap-3">
-                                <div className="w-10 h-10 rounded-xl flex items-center justify-center"
-                                    style={{ background: 'linear-gradient(135deg, #166534, #10B981)' }}>
-                                    <svg className="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2"
-                                            d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
-                                    </svg>
-                                </div>
-                                <div>
-                                    <p className="text-xs font-semibold" style={{ color: '#6B7280' }}>Established</p>
-                                    <p className="text-sm font-extrabold" style={{ color: '#1F2937' }}>Since 2008</p>
-                                </div>
+
+                            {/* Image 2 (Top Right) */}
+                            <div className="relative md:absolute w-full md:w-[48%] aspect-square md:aspect-auto md:h-[50%] md:right-0 md:top-[5%] 
+                                            rounded-[28px] overflow-hidden border-[6px] border-white shadow-[0_15px_30px_rgba(0,0,0,0.12)] 
+                                            transition-all duration-300 hover:-translate-y-[6px] hover:scale-[1.02] 
+                                            md:rotate-[3deg] z-10 hover:z-50">
+                                <img src={img2} alt="Smart Farming Technology" className="w-full h-full object-cover" />
+                            </div>
+
+                            {/* Image 3 (Bottom Right) */}
+                            <div className="relative md:absolute w-full md:w-[52%] aspect-video md:aspect-auto md:h-[42%] md:-right-4 md:bottom-[8%] 
+                                            rounded-[28px] overflow-hidden border-[6px] border-white shadow-[0_15px_30px_rgba(0,0,0,0.15)] 
+                                            transition-all duration-300 hover:-translate-y-[6px] hover:scale-[1.02] 
+                                            md:-rotate-[2deg] z-20 hover:z-50">
+                                <img src={img1} alt="Agriculture Students" className="w-full h-full object-cover" />
                             </div>
                         </div>
-
-                        {/* Decorative ring */}
-                        <div className="absolute -top-5 -left-5 w-24 h-24 rounded-full border-4 opacity-20"
-                            style={{ borderColor: '#F59E0B' }}></div>
-                        <div className="absolute -bottom-5 -right-5 w-16 h-16 rounded-full border-4 opacity-20"
-                            style={{ borderColor: '#84CC16' }}></div>
                     </div>
 
                     {/* Right — Content */}

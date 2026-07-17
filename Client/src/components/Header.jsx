@@ -11,7 +11,6 @@ const Header = () => {
             <div style={{ background: 'linear-gradient(90deg, #04592aff 0%, #157051ff 50%, #7f5a32ff 100%)' }}
                 className="text-white text-xs py-2 px-6 flex justify-between items-center drop-shadow-md">
                 <div className="flex items-center gap-6 font-medium tracking-wide">
-                    <img src={mpLogo} alt="MPOnline" className="h-4 hidden sm:block opacity-90" />
                     <Link to="/" className="hover:text-[#F59E0B] transition-colors hidden sm:block">Home</Link>
                     <a href="https://www.mponline.gov.in" target="_blank" rel="noreferrer"
                         className="hover:text-[#F59E0B] transition-colors hidden sm:block">MPOnline Portal</a>
@@ -26,6 +25,7 @@ const Header = () => {
                     </Link>
                 </div>
             </div>
+
         </header>
     );
 };

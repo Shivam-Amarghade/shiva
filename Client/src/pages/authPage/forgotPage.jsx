@@ -21,7 +21,7 @@ const ForgotPage = () => {
     const handleSubmit = async (e) => {
         e.preventDefault();
         setSubmitted(true);
-        const success = await dispatch(forgotPassword(username));
+        const success = await dispatch(forgotPassword({ username, action: "ForgotPassword" }));
         if (success) {
             setTimeout(() => {
                 navigate('/verify-otp', { state: { username } });

@@ -34,6 +34,7 @@ const LoginPage = () => {
 
     return (
         <div className="min-h-[calc(100vh-100px)] relative flex items-center justify-center overflow-hidden bg-[#F8FAFC]">
+
             {/* Background Branding Elements */}
             <div className="absolute inset-0 z-0 overflow-hidden">
                 <div className="absolute top-0 left-0 w-[500px] h-[500px] rounded-full mix-blend-multiply filter blur-[150px] opacity-15 -translate-x-1/4 -translate-y-1/4 animate-pulse"
@@ -44,7 +45,6 @@ const LoginPage = () => {
 
             <div className="relative z-10 w-full max-w-md px-4 py-8">
                 <div className="text-center mb-8">
-                    <img src={logo} alt="RVSKVV Logo" className="h-24 object-contain mx-auto mb-4" />
                     <h1 className="text-2xl font-bold" style={{ color: '#166534' }}>Student Portal Login</h1>
                 </div>
 

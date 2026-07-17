@@ -11,13 +11,13 @@ const OtpVerifyPage = () => {
     const navigate = useNavigate();
     const location = useLocation();
     const { loading, error, successMessage } = useSelector(state => state.auth || {});
-    
+
     const [otp, setOtp] = useState('');
     const [username, setUsername] = useState(location.state?.username || '');
 
     useEffect(() => {
         dispatch(clearAuthMessages());
-    }, [dispatch]); 
+    }, [dispatch]);
 
     const handleSubmit = (e) => {
         e.preventDefault();
@@ -107,7 +107,7 @@ const OtpVerifyPage = () => {
                         </button>
                     </form>
                 </div>
-                
+
                 <div className="mt-8 flex justify-center space-x-4">
                     <Link to="/forgot-password" className="flex items-center text-sm font-semibold text-gray-500 hover:text-[#1E3A8A] transition group">
                         <svg className="w-4 h-4 mr-1 transform group-hover:-translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">

@@ -1,5 +1,9 @@
 @import "tailwindcss";
 
+html, body {
+  overscroll-behavior: none;
+}
+
 :root {
   --primary: #1E3A8A;
   --secondary: #7C3AED;
@@ -12,20 +16,20 @@
 }
 
 .server_name {
-    /* Your existing CSS below */
+  /* Your existing CSS below */
 }
 
 .server_name {
-    margin: 0;
-    padding: 6px 8px;
-    text-align: right;
-    color: #fff;
-    font-size: 14px;
-    font-weight: bold;
-    position: fixed;
-    bottom: 0;
-    right: 0;
-    background-color: #F59E0B;
-    z-index: 9999;
-    /* Ensure it stays above other content */
+  margin: 0;
+  padding: 6px 8px;
+  text-align: right;
+  color: #fff;
+  font-size: 14px;
+  font-weight: bold;
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  background-color: #F59E0B;
+  z-index: 9999;
+  /* Ensure it stays above other content */
 }
